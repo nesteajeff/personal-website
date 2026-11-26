@@ -267,7 +267,7 @@ export default function Home() {
             </div>
             <div className="spotify-contact-block">
               <p>University of Waterloo</p>
-              <p>Seeking Fall 2026 Internships</p>
+              <p>Seeking 2027 New Grad</p>
               <a href="mailto:jeffrey.peng@uwaterloo.ca">
                 jeffrey.peng@uwaterloo.ca
               </a>
@@ -321,7 +321,7 @@ export default function Home() {
         <section className="spotify-section">
           <h2 className="spotify-section-title">Contact</h2>
           <div className="spotify-contact-card">
-            <p>Seeking Fall 2026 Internships · Let&apos;s connect!</p>
+            <p>Seeking 2027 New Grad · Let&apos;s connect!</p>
             <div className="spotify-actions">
               <a
                 className="spotify-button spotify-button-primary"
