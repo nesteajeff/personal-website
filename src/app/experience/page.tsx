@@ -11,7 +11,7 @@ const experience = [
     company: "eBay",
     location: "Toronto, ON",
     time: "May - August 2026",
-    logo: "/ebay_logo.svg",
+    logo: "/ebay_logo.png",
     bullets: [
       "Developed a Kotlin-based debugger platform for the eBay app, surfacing key metrics and debugging insights, cutting investigation time by 60% for 200+ developers.",
       "Fixed 10+ Android bugs across seller workflows using Proxyman, cutting high-priority bug resolution time by 20%.",
