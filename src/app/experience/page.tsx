@@ -7,19 +7,31 @@ import { useNowPlaying } from "../../components/NowPlayingProvider";
 
 const experience = [
   {
-    role: "Data Scientist",
+    role: "Software Engineer",
+    company: "eBay",
+    location: "Toronto, ON",
+    time: "May - August 2026",
+    logo: "/ebay_logo.svg",
+    bullets: [
+      "Developed a Kotlin-based debugger platform for the eBay app, surfacing key metrics and debugging insights, cutting investigation time by 60% for 200+ developers.",
+      "Fixed 10+ Android bugs across seller workflows using Proxyman, cutting high-priority bug resolution time by 20%.",
+      "eBay Quests: Built an AI/NLP feature that matched buyer requests to relevant listings and showed sellers buyer demand for their inventory, reducing buyer search time by 40%.",
+    ],
+  },
+  {
+    role: "Software Engineer",
     company: "Loblaw Digital",
     location: "Toronto, ON",
     time: "September - December 2025",
     logo: "/loblaw_digital_logo.jpeg",
     bullets: [
       "Led development of a Python-based LLM system for invoice anomaly detection to reduce $300M in annual maintenance spend by 10%, integrating SQL and Looker dashboards to visualize model insights for business teams.",
-      "Built a batch-processing system in Python (JSONL + LiteLLM) with prompt caching to operate within API rate limits, cutting request volume from 600,000+ to 600 and enabling cost-efficient, scalable processing on enterprise data.",
+      "Built a batch-processing system in Python (JSONL + LiteLLM) with prompt caching to operate within API rate limits, cutting request volume from 600,000+ to 6,000 and enabling cost-efficient, scalable processing on enterprise data.",
       "Engineered and selected features for LLM invoice classification, improving model accuracy from 62% to 85%.",
     ],
   },
   {
-    role: "Data Scientist",
+    role: "Software Engineer",
     company: "Miovision",
     location: "Kitchener, ON",
     time: "May - August 2024",
