@@ -288,7 +288,7 @@ export default function Home() {
             <div className="spotify-playlist-card">
               <div>
                 <h3>Experience</h3>
-                <p>3 tracks</p>
+                <p>4 tracks</p>
               </div>
               <Link className="spotify-play" href="/experience">
                 Play

@@ -66,11 +66,13 @@ export default function ExperiencePage() {
         subtitle: item.company,
         coverSrc: item.logo,
         audioSrc:
-          item.company === "Loblaw Digital"
+          item.company === "eBay"
+          ? "/little_life.mp3"
+            : item.company === "Loblaw Digital"
             ? "/september_song.mp3"
-            : item.company === "Miovision"
+              : item.company === "Miovision"
               ? "/now_we_are_free.mp3"
-              : "/clairo_joanie.mp3",
+                : "/clairo_joanie.mp3",
       })),
     []
   );
