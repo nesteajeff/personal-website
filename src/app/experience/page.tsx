@@ -13,9 +13,9 @@ const experience = [
     time: "May - August 2026",
     logo: "/ebay_logo.png",
     bullets: [
-      "Developed a Kotlin-based debugger platform for the eBay app, surfacing key metrics and debugging insights, cutting investigation time by 60% for 200+ developers.",
-      "Fixed 10+ Android bugs across seller workflows using Proxyman, cutting high-priority bug resolution time by 20%.",
-      "eBay Quests: Built an AI/NLP feature that matched buyer requests to relevant listings and showed sellers buyer demand for their inventory, reducing buyer search time by 40%.",
+      "Developed a Kotlin-based debugger platform for the eBay app, surfacing key metrics and debugging insights, cutting investigation time for 200+ developers.",
+      "Fixed Android bugs across seller workflows using Proxyman, cutting high-priority bug resolution time by 20%.",
+      "Built eBay Quests, an AI/NLP feature prototype that matched buyer requests to relevant listings and showed sellers the buyer demand for their inventory.",
     ],
   },
   {
@@ -27,7 +27,7 @@ const experience = [
     bullets: [
       "Led development of a Python-based LLM system for invoice anomaly detection to reduce $300M in annual maintenance spend by 10%, integrating SQL and Looker dashboards to visualize model insights for business teams.",
       "Built a batch-processing system in Python (JSONL + LiteLLM) with prompt caching to operate within API rate limits, cutting request volume from 600,000+ to 6,000 and enabling cost-efficient, scalable processing on enterprise data.",
-      "Engineered and selected features for LLM invoice classification, improving model accuracy from 62% to 85%.",
+      "Engineered and selected features for LLM invoice classification, improving model accuracy from 75% to 88%.",
     ],
   },
   {
@@ -37,8 +37,8 @@ const experience = [
     time: "May - August 2024",
     logo: "/miovision_logo.jpg",
     bullets: [
-      "Built and tuned logistic regression, decision tree, and random forest ML models to predict traffic collisions using scikit-learn, pandas, numpy, and matplotlib, helping city planners identify high-risk intersections.",
       "Created dashboards and reports in Looker, leveraging SQL to join, filter, and transform raw traffic data into meaningful visual insights for stakeholders.",
+      "Reviewed logistic regression, decision tree, and random forest ML models to predict traffic collisions using scikit-learn, pandas, numpy, and matplotlib, helping city planners identify high-risk intersections.",
       "Developed a Python package for traffic flow modeling, signal optimization, and traffic model validation.",
     ],
   },
@@ -49,7 +49,7 @@ const experience = [
     time: "January - April 2023",
     logo: "/w_store_logo.jpeg",
     bullets: [
-      "Optimized W Store product filtering by creating and populating new index tables with SQL and BASIC, cutting query time from 2.3 seconds to <0.01 seconds for 40,000+ students.",
+      "Optimized W Store product filtering by creating and populating new index tables with SQL and BASIC, cutting query time for 40,000+ students.",
       "Owned the end-to-end design and development of a new web application that allowed professors to submit an exam print form using PHP, MySQL, AJAX, jQuery, and HTML/CSS.",
       "Modernized Docker dependencies for Magento upgrades, improving system stability and deployment efficiency.",
     ],
@@ -196,7 +196,7 @@ export default function ExperiencePage() {
           <div className="spotify-top-actions">
             <a
               className="spotify-top-icon"
-              href="mailto:jeffrey.peng@uwaterloo.ca"
+              href="mailto:jeffreypeng2@gmail.com"
               aria-label="Email"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">

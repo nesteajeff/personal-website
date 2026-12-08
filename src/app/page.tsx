@@ -63,7 +63,7 @@ const projects = [
 const education = {
   school: "University of Waterloo",
   time: "September 2021 - December 2026",
-  program: "Candidate for Bachelor of Computer Science, Honours",
+  program: "Bachelor of Computer Science, Honours",
   courses:
     "Databases (SQL), Artificial Intelligence (Python), Agile Web Dev (Python, SQL & JS), Software Design, Financial Data Analytics (Python), OOP (bash & C++), Data Structures (C++), Algorithms, Functional Programming",
 };
@@ -199,7 +199,7 @@ export default function Home() {
             <div className="spotify-top-actions">
               <a
                 className="spotify-top-icon"
-                href="mailto:jeffrey.peng@uwaterloo.ca"
+                href="mailto:jeffreypeng2@gmail.com"
                 aria-label="Email"
               >
                 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -268,8 +268,8 @@ export default function Home() {
             <div className="spotify-contact-block">
               <p>University of Waterloo</p>
               <p>Seeking 2027 New Grad</p>
-              <a href="mailto:jeffrey.peng@uwaterloo.ca">
-                jeffrey.peng@uwaterloo.ca
+              <a href="mailto:jeffreypeng2@gmail.com">
+                jeffreypeng2@gmail.com
               </a>
               <a
                 href="https://linkedin.com/in/jmpeng/"
@@ -325,7 +325,7 @@ export default function Home() {
             <div className="spotify-actions">
               <a
                 className="spotify-button spotify-button-primary"
-                href="mailto:jeffrey.peng@uwaterloo.ca"
+                href="mailto:jeffreypeng2@gmail.com"
               >
                 Email
               </a>

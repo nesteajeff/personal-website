@@ -174,7 +174,7 @@ export default function ProjectsPage() {
           <div className="spotify-top-actions">
             <a
               className="spotify-top-icon"
-              href="mailto:jeffrey.peng@uwaterloo.ca"
+              href="mailto:jeffreypeng2@gmail.com"
               aria-label="Email"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
