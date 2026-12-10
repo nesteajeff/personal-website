@@ -13,9 +13,9 @@ const experience = [
     time: "May - August 2026",
     logo: "/ebay_logo.png",
     bullets: [
-      "Developed a Kotlin-based debugger platform for the eBay app, surfacing key metrics and debugging insights, cutting investigation time for 200+ developers.",
-      "Fixed Android bugs across seller workflows using Proxyman, cutting high-priority bug resolution time by 20%.",
-      "Built eBay Quests, an AI/NLP feature prototype that matched buyer requests to relevant listings and showed sellers the buyer demand for their inventory.",
+      "Developed a Kotlin-based debugger platform for the eBay app, surfacing key metrics and diagnostic insights, reducing debugging time for 200+ developers.",
+      "Resolved Android issues across seller workflows using Proxyman, cutting high-priority bug resolution time by 20%.",
+      "Built eBay Quests, an NLP-powered prototype that matched buyer requests to relevant listings and helped sellers identify buyer demand for their inventory.",
     ],
   },
   {
@@ -38,8 +38,8 @@ const experience = [
     logo: "/miovision_logo.jpg",
     bullets: [
       "Created dashboards and reports in Looker, leveraging SQL to join, filter, and transform raw traffic data into meaningful visual insights for stakeholders.",
-      "Reviewed logistic regression, decision tree, and random forest ML models to predict traffic collisions using scikit-learn, pandas, numpy, and matplotlib, helping city planners identify high-risk intersections.",
       "Developed a Python package for traffic flow modeling, signal optimization, and traffic model validation.",
+      "Evaluated and compared logistic regression, decision tree, and random forest ML models to predict traffic collisions using scikit-learn, pandas, numpy, and matplotlib, helping city planners identify high-risk intersections.",
     ],
   },
   {
@@ -49,7 +49,7 @@ const experience = [
     time: "January - April 2023",
     logo: "/w_store_logo.jpeg",
     bullets: [
-      "Optimized W Store product filtering by creating and populating new index tables with SQL and BASIC, cutting query time for 40,000+ students.",
+      "Optimized W Store product filtering by creating and populating new index tables with SQL and BASIC, reducing query latency for 40,000+ students.",
       "Owned the end-to-end design and development of a new web application that allowed professors to submit an exam print form using PHP, MySQL, AJAX, jQuery, and HTML/CSS.",
       "Modernized Docker dependencies for Magento upgrades, improving system stability and deployment efficiency.",
     ],
